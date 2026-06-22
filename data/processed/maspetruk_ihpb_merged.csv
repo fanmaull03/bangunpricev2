@@ -1,0 +1,85 @@
+tahun,edisi,komoditas,satuan,harga_banyumas,harga_purbalingga,label,kategori,periode,ihpb_semester
+2021,Ed1,BATU KALI Bulat Utuh,m3,137000.0,180000.0,BATU KALI Bulat Utuh,Agregat & Material Dasar,2021 Ed1,100.61420720880682
+2021,Ed1,Kerikil,m3,154230.0,225000.0,Kerikil,Agregat & Material Dasar,2021 Ed1,105.50645067804025
+2021,Ed1,Bata merah,Buah,610.0,700.0,Bata merah,Bahan Jadi Pabrikan,2021 Ed1,98.48948749504898
+2021,Ed1,Semen Portland,kg,1000.0,1040.0,Semen Portland,Bahan Jadi Pabrikan,2021 Ed1,99.59393377301457
+2021,Ed1,Besi Beton Polos,kg,9130.0,9130.0,Besi Beton Polos,Bahan Jadi Pabrikan,2021 Ed1,98.70639420831388
+2021,Ed1,Koral Beton (m3),m3,225000.0,225000.0,Koral Beton,Material Finishing & Struktur,2021 Ed1,105.50645067804025
+2021,Ed1,PASIR Urug,m3,180000.0,150000.0,PASIR Urug,Agregat & Material Dasar,2021 Ed1,100.78131412320242
+2021,Ed1,Pasir Beton,m3,270000.0,198500.0,Pasir Beton,Agregat & Material Dasar,2021 Ed1,100.78131412320242
+2021,Ed2,BATU KALI Bulat Utuh,m3,142500.0,183750.0,BATU KALI Bulat Utuh,Agregat & Material Dasar,2021 Ed2,100.61420720880682
+2021,Ed2,Kerikil,m3,154230.0,225000.0,Kerikil,Agregat & Material Dasar,2021 Ed2,105.50645067804025
+2021,Ed2,Bata merah,Buah,600.0,725.0,Bata merah,Bahan Jadi Pabrikan,2021 Ed2,98.48948749504898
+2021,Ed2,Besi Beton Polos,kg,9400.0,10560.0,Besi Beton Polos,Bahan Jadi Pabrikan,2021 Ed2,98.70639420831388
+2021,Ed2,Koral Beton (m3),m3,288000.0,225000.0,Koral Beton,Material Finishing & Struktur,2021 Ed2,105.50645067804025
+2021,Ed2,PASIR Urug,m3,180000.0,150000.0,PASIR Urug,Agregat & Material Dasar,2021 Ed2,100.78131412320242
+2021,Ed2,Pasir Beton,m3,270000.0,198500.0,Pasir Beton,Agregat & Material Dasar,2021 Ed2,100.78131412320242
+2022,Ed1,Bata merah,Buah,60000.0,70000.0,Bata merah,Bahan Jadi Pabrikan,2022 Ed1,98.48948749504898
+2022,Ed1,Besi Beton Polos,kg,1365000.0,1056000.0,Besi Beton Polos,Bahan Jadi Pabrikan,2022 Ed1,98.70639420831388
+2022,Ed1,Bata Ringan Tebal 10 cm,buah,700000.0,700000.0,Bata Ringan Tebal 10 cm,Material Finishing & Struktur,2022 Ed1,101.69688505007811
+2022,Ed2,BATU KALI Bulat Utuh,m3,203774.0,183750.0,BATU KALI Bulat Utuh,Agregat & Material Dasar,2022 Ed2,100.61420720880682
+2022,Ed2,Koral Beton (m3),m3,288000.0,320875.0,Koral Beton,Material Finishing & Struktur,2022 Ed2,105.50645067804025
+2022,Ed2,PASIR Urug,m3,165000.0,150000.0,PASIR Urug,Agregat & Material Dasar,2022 Ed2,100.78131412320242
+2022,Ed2,Pasir Beton,m3,235000.0,235000.0,Pasir Beton,Agregat & Material Dasar,2022 Ed2,100.78131412320242
+2022,Ed2,Kerikil,m3,154230.0,225000.0,Kerikil,Agregat & Material Dasar,2022 Ed2,105.50645067804025
+2022,Ed2,Bata merah,Buah,680.0,680.0,Bata merah,Bahan Jadi Pabrikan,2022 Ed2,98.48948749504898
+2022,Ed2,Semen Portland,kg,1160.0,1100.0,Semen Portland,Bahan Jadi Pabrikan,2022 Ed2,99.59393377301457
+2022,Ed2,Besi Beton Polos,kg,9130.0,9130.0,Besi Beton Polos,Bahan Jadi Pabrikan,2022 Ed2,98.70639420831388
+2023,Ed1,BATU KALI Bulat Utuh,m3,210686.0,242850.0,BATU KALI Bulat Utuh,Agregat & Material Dasar,2023 Ed1,100.61420720880682
+2023,Ed1,Kerikil,m3,226500.0,273000.0,Kerikil,Agregat & Material Dasar,2023 Ed1,105.50645067804025
+2023,Ed1,Bata merah,Buah,776.0,801.0,Bata merah,Bahan Jadi Pabrikan,2023 Ed1,98.48948749504898
+2023,Ed1,Koral Beton (m3),m3,271000.0,331500.0,Koral Beton,Material Finishing & Struktur,2023 Ed1,105.50645067804025
+2023,Ed1,PASIR Urug,m3,179981.0,270633.0,PASIR Urug,Agregat & Material Dasar,2023 Ed1,100.78131412320242
+2023,Ed1,Pasir Beton,m3,312462.0,283712.0,Pasir Beton,Agregat & Material Dasar,2023 Ed1,100.78131412320242
+2023,Ed1,Semen Portland,kg,1242.0,1307.0,Semen Portland,Bahan Jadi Pabrikan,2023 Ed1,99.59393377301457
+2023,Ed1,Besi Beton Polos,kg,13000.0,13000.0,Besi Beton Polos,Bahan Jadi Pabrikan,2023 Ed1,98.70639420831388
+2023,Ed1,Bata Ringan Tebal 10 cm,buah,7300.0,7300.0,Bata Ringan Tebal 10 cm,Material Finishing & Struktur,2023 Ed1,101.69688505007811
+2023,Ed1,Cat Kayu Dasar,kg,80600.0,74333.0,Cat Kayu Dasar,Material Finishing & Struktur,2023 Ed1,101.37644506431117
+2023,Ed2,Bata merah,buah,725.0,800.0,Bata merah,Bahan Jadi Pabrikan,2023 Ed2,98.48948749504898
+2023,Ed2,Bata Ringan Tebal 10 cm,buah,7702.0,8863.0,Bata Ringan Tebal 10 cm,Material Finishing & Struktur,2023 Ed2,101.69688505007811
+2023,Ed2,BATU KALI Bulat Utuh,m3,199468.0,265750.0,BATU KALI Bulat Utuh,Agregat & Material Dasar,2023 Ed2,100.61420720880682
+2023,Ed2,Kerikil,m3,252600.0,302000.0,Kerikil,Agregat & Material Dasar,2023 Ed2,105.50645067804025
+2023,Ed2,Koral Beton (m3),m3,287666.0,306500.0,Koral Beton,Material Finishing & Struktur,2023 Ed2,105.50645067804025
+2023,Ed2,Pasir Beton,m3,277216.0,275160.0,Pasir Beton,Agregat & Material Dasar,2023 Ed2,100.78131412320242
+2023,Ed2,PASIR Urug,m3,206156.0,209458.0,PASIR Urug,Agregat & Material Dasar,2023 Ed2,100.78131412320242
+2023,Ed2,Semen Portland,kg,1328.0,1555.0,Semen Portland,Bahan Jadi Pabrikan,2023 Ed2,99.59393377301457
+2023,Ed2,Cat Kayu Dasar,kg,55283.0,74500.0,Cat Kayu Dasar,Material Finishing & Struktur,2023 Ed2,101.37644506431117
+2024,Ed1,Besi Beton Polos,kg,10825.0,13333.0,Besi Beton Polos,Bahan Jadi Pabrikan,2024 Ed1,98.70639420831388
+2024,Ed1,Bata merah,m3,650250.0,650250.0,Bata merah,Bahan Jadi Pabrikan,2024 Ed1,98.48948749504898
+2024,Ed1,Bata merah,buah,725.0,825.0,Bata merah,Bahan Jadi Pabrikan,2024 Ed1,98.48948749504898
+2024,Ed1,Bata Ringan Tebal 10 cm,buah,8152.0,8801.0,Bata Ringan Tebal 10 cm,Material Finishing & Struktur,2024 Ed1,101.69688505007811
+2024,Ed1,BATU KALI Bulat Utuh,m3,281600.0,277000.0,BATU KALI Bulat Utuh,Agregat & Material Dasar,2024 Ed1,100.61420720880682
+2024,Ed1,Kerikil,m3,323600.0,339560.0,Kerikil,Agregat & Material Dasar,2024 Ed1,105.50645067804025
+2024,Ed1,Koral Beton (m3),m3,310800.0,324000.0,Koral Beton,Material Finishing & Struktur,2024 Ed1,105.50645067804025
+2024,Ed1,Pasir Beton,m3,279000.0,288971.0,Pasir Beton,Agregat & Material Dasar,2024 Ed1,100.78131412320242
+2024,Ed1,PASIR Urug,m3,230958.0,228758.0,PASIR Urug,Agregat & Material Dasar,2024 Ed1,100.78131412320242
+2024,Ed1,Semen Portland,kg,1325.0,1354.0,Semen Portland,Bahan Jadi Pabrikan,2024 Ed1,99.59393377301457
+2024,Ed1,Cat Kayu Dasar,kg,68785.0,72367.0,Cat Kayu Dasar,Material Finishing & Struktur,2024 Ed1,101.37644506431117
+2025,Ed1,Bata Ringan Tebal 10 cm,Buah,8036.0,9423.0,Bata Ringan Tebal 10 cm,Material Finishing & Struktur,2025 Ed1,102.02833333333332
+2025,Ed1,Cat Kayu Dasar,kg,116633.0,113800.0,Cat Kayu Dasar,Material Finishing & Struktur,2025 Ed1,102.37166666666667
+2025,Ed1,Koral Beton (m3),m3,300000.0,300000.0,Koral Beton,Material Finishing & Struktur,2025 Ed1,105.47666666666667
+2025,Ed1,Pasir Beton,m3,287369.0,277928.0,Pasir Beton,Agregat & Material Dasar,2025 Ed1,102.96333333333332
+2023,Ed2,Bata merah,buah,725.0,800.0,Bata merah,Bahan Jadi Pabrikan,2023 Ed2,98.48948749504898
+2023,Ed2,Bata Ringan Tebal 10 cm,buah,7702.0,8863.0,Bata Ringan Tebal 10 cm,Material Finishing & Struktur,2023 Ed2,101.69688505007811
+2023,Ed2,BATU KALI Bulat Utuh,m3,199468.0,265750.0,BATU KALI Bulat Utuh,Agregat & Material Dasar,2023 Ed2,100.61420720880682
+2023,Ed2,Kerikil,m3,252600.0,302000.0,Kerikil,Agregat & Material Dasar,2023 Ed2,105.50645067804025
+2023,Ed2,Koral Beton (m3),m3,287666.0,306500.0,Koral Beton,Material Finishing & Struktur,2023 Ed2,105.50645067804025
+2023,Ed2,Pasir Beton,m3,277216.0,275160.0,Pasir Beton,Agregat & Material Dasar,2023 Ed2,100.78131412320242
+2023,Ed2,PASIR Urug,m3,206156.0,209458.0,PASIR Urug,Agregat & Material Dasar,2023 Ed2,100.78131412320242
+2023,Ed2,Semen Portland,kg,1328.0,1555.0,Semen Portland,Bahan Jadi Pabrikan,2023 Ed2,99.59393377301457
+2023,Ed2,Cat Kayu Dasar,kg,55283.0,74500.0,Cat Kayu Dasar,Material Finishing & Struktur,2023 Ed2,101.37644506431117
+2024,Ed1,Besi Beton Polos,kg,10825.0,13333.0,Besi Beton Polos,Bahan Jadi Pabrikan,2024 Ed1,98.70639420831388
+2024,Ed1,Bata merah,m3,650250.0,650250.0,Bata merah,Bahan Jadi Pabrikan,2024 Ed1,98.48948749504898
+2024,Ed1,Bata merah,buah,725.0,825.0,Bata merah,Bahan Jadi Pabrikan,2024 Ed1,98.48948749504898
+2024,Ed1,Bata Ringan Tebal 10 cm,buah,8152.0,8801.0,Bata Ringan Tebal 10 cm,Material Finishing & Struktur,2024 Ed1,101.69688505007811
+2024,Ed1,BATU KALI Bulat Utuh,m3,281600.0,277000.0,BATU KALI Bulat Utuh,Agregat & Material Dasar,2024 Ed1,100.61420720880682
+2024,Ed1,Kerikil,m3,323600.0,339560.0,Kerikil,Agregat & Material Dasar,2024 Ed1,105.50645067804025
+2024,Ed1,Koral Beton (m3),m3,310800.0,324000.0,Koral Beton,Material Finishing & Struktur,2024 Ed1,105.50645067804025
+2024,Ed1,Pasir Beton,m3,279000.0,288971.0,Pasir Beton,Agregat & Material Dasar,2024 Ed1,100.78131412320242
+2024,Ed1,PASIR Urug,m3,230958.0,228758.0,PASIR Urug,Agregat & Material Dasar,2024 Ed1,100.78131412320242
+2024,Ed1,Semen Portland,kg,1325.0,1354.0,Semen Portland,Bahan Jadi Pabrikan,2024 Ed1,99.59393377301457
+2024,Ed1,Cat Kayu Dasar,kg,68785.0,72367.0,Cat Kayu Dasar,Material Finishing & Struktur,2024 Ed1,101.37644506431117
+2025,Ed1,Bata Ringan Tebal 10 cm,Buah,8036.0,9423.0,Bata Ringan Tebal 10 cm,Material Finishing & Struktur,2025 Ed1,102.02833333333332
+2025,Ed1,Cat Kayu Dasar,kg,116633.0,113800.0,Cat Kayu Dasar,Material Finishing & Struktur,2025 Ed1,102.37166666666667
+2025,Ed1,Koral Beton (m3),m3,300000.0,300000.0,Koral Beton,Material Finishing & Struktur,2025 Ed1,105.47666666666667
+2025,Ed1,Pasir Beton,m3,287369.0,277928.0,Pasir Beton,Agregat & Material Dasar,2025 Ed1,102.96333333333332

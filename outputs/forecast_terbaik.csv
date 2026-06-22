@@ -1,0 +1,121 @@
+komoditas,kabupaten,model,tanggal,harga_pred
+BATU KALI Bulat Utuh,banyumas,ARIMA,2024-02-01,285596.1
+BATU KALI Bulat Utuh,banyumas,ARIMA,2024-03-01,289592.2
+BATU KALI Bulat Utuh,banyumas,ARIMA,2024-04-01,293588.3
+BATU KALI Bulat Utuh,banyumas,ARIMA,2024-05-01,297584.41
+BATU KALI Bulat Utuh,banyumas,ARIMA,2024-06-01,301580.51
+BATU KALI Bulat Utuh,banyumas,ARIMA,2024-07-01,305576.61
+BATU KALI Bulat Utuh,purbalingga,ARIMA,2024-02-01,278492.53
+BATU KALI Bulat Utuh,purbalingga,ARIMA,2024-03-01,279985.06
+BATU KALI Bulat Utuh,purbalingga,ARIMA,2024-04-01,281477.59
+BATU KALI Bulat Utuh,purbalingga,ARIMA,2024-05-01,282970.11
+BATU KALI Bulat Utuh,purbalingga,ARIMA,2024-06-01,284462.64
+BATU KALI Bulat Utuh,purbalingga,ARIMA,2024-07-01,285955.16
+Bata Ringan Tebal 10 cm,banyumas,ARIMA,2025-02-01,8026.98
+Bata Ringan Tebal 10 cm,banyumas,ARIMA,2025-03-01,8018.57
+Bata Ringan Tebal 10 cm,banyumas,ARIMA,2025-04-01,8010.74
+Bata Ringan Tebal 10 cm,banyumas,ARIMA,2025-05-01,8003.45
+Bata Ringan Tebal 10 cm,banyumas,ARIMA,2025-06-01,7996.66
+Bata Ringan Tebal 10 cm,banyumas,ARIMA,2025-07-01,7990.34
+Bata Ringan Tebal 10 cm,purbalingga,ARIMA,2025-02-01,9470.14
+Bata Ringan Tebal 10 cm,purbalingga,ARIMA,2025-03-01,9512.84
+Bata Ringan Tebal 10 cm,purbalingga,ARIMA,2025-04-01,9551.49
+Bata Ringan Tebal 10 cm,purbalingga,ARIMA,2025-05-01,9586.5
+Bata Ringan Tebal 10 cm,purbalingga,ARIMA,2025-06-01,9618.2
+Bata Ringan Tebal 10 cm,purbalingga,ARIMA,2025-07-01,9646.91
+Bata merah,banyumas,ARIMA,2024-02-01,725.0
+Bata merah,banyumas,ARIMA,2024-03-01,725.0
+Bata merah,banyumas,ARIMA,2024-04-01,725.0
+Bata merah,banyumas,ARIMA,2024-05-01,725.0
+Bata merah,banyumas,ARIMA,2024-06-01,725.0
+Bata merah,banyumas,ARIMA,2024-07-01,725.0
+Bata merah,purbalingga,ARIMA,2024-02-01,828.26
+Bata merah,purbalingga,ARIMA,2024-03-01,830.73
+Bata merah,purbalingga,ARIMA,2024-04-01,832.6
+Bata merah,purbalingga,ARIMA,2024-05-01,834.03
+Bata merah,purbalingga,ARIMA,2024-06-01,835.11
+Bata merah,purbalingga,ARIMA,2024-07-01,835.93
+Besi Beton Polos,banyumas,ARIMA,2024-02-01,10693.9
+Besi Beton Polos,banyumas,ARIMA,2024-03-01,10602.32
+Besi Beton Polos,banyumas,ARIMA,2024-04-01,10538.35
+Besi Beton Polos,banyumas,ARIMA,2024-05-01,10493.67
+Besi Beton Polos,banyumas,ARIMA,2024-06-01,10462.45
+Besi Beton Polos,banyumas,ARIMA,2024-07-01,10440.65
+Besi Beton Polos,purbalingga,ARIMA,2024-02-01,13353.79
+Besi Beton Polos,purbalingga,ARIMA,2024-03-01,13368.96
+Besi Beton Polos,purbalingga,ARIMA,2024-04-01,13380.04
+Besi Beton Polos,purbalingga,ARIMA,2024-05-01,13388.13
+Besi Beton Polos,purbalingga,ARIMA,2024-06-01,13394.03
+Besi Beton Polos,purbalingga,ARIMA,2024-07-01,13398.34
+Cat Kayu Dasar,banyumas,ARIMA,2025-02-01,118081.47
+Cat Kayu Dasar,banyumas,ARIMA,2025-03-01,119529.89
+Cat Kayu Dasar,banyumas,ARIMA,2025-04-01,120978.28
+Cat Kayu Dasar,banyumas,ARIMA,2025-05-01,122426.62
+Cat Kayu Dasar,banyumas,ARIMA,2025-06-01,123874.92
+Cat Kayu Dasar,banyumas,ARIMA,2025-07-01,125323.18
+Cat Kayu Dasar,purbalingga,ARIMA,2025-02-01,115427.28
+Cat Kayu Dasar,purbalingga,ARIMA,2025-03-01,117054.55
+Cat Kayu Dasar,purbalingga,ARIMA,2025-04-01,118681.8
+Cat Kayu Dasar,purbalingga,ARIMA,2025-05-01,120309.04
+Cat Kayu Dasar,purbalingga,ARIMA,2025-06-01,121936.27
+Cat Kayu Dasar,purbalingga,ARIMA,2025-07-01,123563.49
+Kerikil,banyumas,ARIMA,2024-02-01,324820.62
+Kerikil,banyumas,ARIMA,2024-03-01,326041.25
+Kerikil,banyumas,ARIMA,2024-04-01,327261.87
+Kerikil,banyumas,ARIMA,2024-05-01,328482.5
+Kerikil,banyumas,ARIMA,2024-06-01,329703.12
+Kerikil,banyumas,ARIMA,2024-07-01,330923.74
+Kerikil,purbalingga,ARIMA,2024-02-01,341310.32
+Kerikil,purbalingga,ARIMA,2024-03-01,343060.65
+Kerikil,purbalingga,ARIMA,2024-04-01,344810.97
+Kerikil,purbalingga,ARIMA,2024-05-01,346561.3
+Kerikil,purbalingga,ARIMA,2024-06-01,348311.62
+Kerikil,purbalingga,ARIMA,2024-07-01,350061.94
+Koral Beton (m3),banyumas,ARIMA,2025-02-01,300006.51
+Koral Beton (m3),banyumas,ARIMA,2025-03-01,300000.46
+Koral Beton (m3),banyumas,ARIMA,2025-04-01,300006.08
+Koral Beton (m3),banyumas,ARIMA,2025-05-01,300000.86
+Koral Beton (m3),banyumas,ARIMA,2025-06-01,300005.71
+Koral Beton (m3),banyumas,ARIMA,2025-07-01,300001.2
+Koral Beton (m3),purbalingga,ARIMA,2025-02-01,299951.73
+Koral Beton (m3),purbalingga,ARIMA,2025-03-01,299923.48
+Koral Beton (m3),purbalingga,ARIMA,2025-04-01,299906.95
+Koral Beton (m3),purbalingga,ARIMA,2025-05-01,299897.27
+Koral Beton (m3),purbalingga,ARIMA,2025-06-01,299891.61
+Koral Beton (m3),purbalingga,ARIMA,2025-07-01,299888.3
+PASIR Urug,banyumas,ARIMA,2024-02-01,231116.46
+PASIR Urug,banyumas,ARIMA,2024-03-01,231274.92
+PASIR Urug,banyumas,ARIMA,2024-04-01,231433.38
+PASIR Urug,banyumas,ARIMA,2024-05-01,231591.83
+PASIR Urug,banyumas,ARIMA,2024-06-01,231750.29
+PASIR Urug,banyumas,ARIMA,2024-07-01,231908.75
+PASIR Urug,purbalingga,ARIMA,2024-02-01,229196.89
+PASIR Urug,purbalingga,ARIMA,2024-03-01,229394.25
+PASIR Urug,purbalingga,ARIMA,2024-04-01,229483.0
+PASIR Urug,purbalingga,ARIMA,2024-05-01,229522.9
+PASIR Urug,purbalingga,ARIMA,2024-06-01,229540.85
+PASIR Urug,purbalingga,ARIMA,2024-07-01,229548.91
+Pasir Beton,banyumas,ARIMA,2025-02-01,287387.89
+Pasir Beton,banyumas,ARIMA,2025-03-01,287395.76
+Pasir Beton,banyumas,ARIMA,2025-04-01,287399.03
+Pasir Beton,banyumas,ARIMA,2025-05-01,287400.4
+Pasir Beton,banyumas,ARIMA,2025-06-01,287400.97
+Pasir Beton,banyumas,ARIMA,2025-07-01,287401.2
+Pasir Beton,purbalingga,ARIMA,2025-02-01,279535.25
+Pasir Beton,purbalingga,ARIMA,2025-03-01,281142.26
+Pasir Beton,purbalingga,ARIMA,2025-04-01,282749.04
+Pasir Beton,purbalingga,ARIMA,2025-05-01,284355.59
+Pasir Beton,purbalingga,ARIMA,2025-06-01,285961.9
+Pasir Beton,purbalingga,ARIMA,2025-07-01,287567.98
+Semen Portland,banyumas,ARIMA,2024-02-01,1324.52
+Semen Portland,banyumas,ARIMA,2024-03-01,1324.06
+Semen Portland,banyumas,ARIMA,2024-04-01,1323.63
+Semen Portland,banyumas,ARIMA,2024-05-01,1323.21
+Semen Portland,banyumas,ARIMA,2024-06-01,1322.81
+Semen Portland,banyumas,ARIMA,2024-07-01,1322.43
+Semen Portland,purbalingga,ARIMA,2024-02-01,1325.55
+Semen Portland,purbalingga,ARIMA,2024-03-01,1301.71
+Semen Portland,purbalingga,ARIMA,2024-04-01,1281.73
+Semen Portland,purbalingga,ARIMA,2024-05-01,1264.99
+Semen Portland,purbalingga,ARIMA,2024-06-01,1250.96
+Semen Portland,purbalingga,ARIMA,2024-07-01,1239.2

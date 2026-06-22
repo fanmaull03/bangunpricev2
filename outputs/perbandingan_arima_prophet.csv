@@ -1,0 +1,21 @@
+komoditas,kabupaten,ARIMA,Prophet,model_terbaik,selisih_mape
+BATU KALI Bulat Utuh,banyumas,7.78,15.98,ARIMA,-8.2
+BATU KALI Bulat Utuh,purbalingga,0.63,1.5,ARIMA,-0.87
+Bata Ringan Tebal 10 cm,banyumas,0.03,0.0,Prophet,0.03
+Bata Ringan Tebal 10 cm,purbalingga,0.17,0.0,Prophet,0.17
+Bata merah,banyumas,0.0,2.97,ARIMA,-2.97
+Bata merah,purbalingga,0.35,1.17,ARIMA,-0.82
+Besi Beton Polos,banyumas,1.42,14.05,ARIMA,-12.63
+Besi Beton Polos,purbalingga,0.16,7.09,ARIMA,-6.93
+Cat Kayu Dasar,banyumas,7.0,15.6,ARIMA,-8.6
+Cat Kayu Dasar,purbalingga,3.74,0.03,Prophet,3.71
+Kerikil,banyumas,5.18,4.9,Prophet,0.28
+Kerikil,purbalingga,3.54,0.92,Prophet,2.62
+Koral Beton (m3),banyumas,0.95,0.0,Prophet,0.95
+Koral Beton (m3),purbalingga,1.3,0.01,Prophet,1.29
+PASIR Urug,banyumas,3.24,0.21,Prophet,3.03
+PASIR Urug,purbalingga,2.63,8.76,ARIMA,-6.13
+Pasir Beton,banyumas,0.48,0.88,ARIMA,-0.4
+Pasir Beton,purbalingga,1.36,0.4,Prophet,0.96
+Semen Portland,banyumas,0.01,2.66,ARIMA,-2.65
+Semen Portland,purbalingga,1.34,17.1,ARIMA,-15.76
